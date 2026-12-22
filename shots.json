@@ -1,0 +1,6 @@
+[
+  { "name": "01-cover-race.jpg", "query": "?shot=cover" },
+  { "name": "02-grid-countdown.jpg", "query": "?shot=grid" },
+  { "name": "03-final-lap-boost.jpg", "query": "?shot=boost" },
+  { "name": "04-finish-first.jpg", "query": "?shot=finish" }
+]
